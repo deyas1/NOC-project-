@@ -2,6 +2,10 @@
 
 A desktop application built with Java Swing for managing LPG cylinder bookings and customer registrations.
 
+![Screenshot 1](screenshot1.png)
+![Screenshot 2](screenshot2.png)
+![Screenshot 3](screenshot3.png)
+
 ## Features
 - Register domestic and commercial cylinder bookings
 - Auto-calculate subsidy and discounts
